@@ -1,0 +1,74 @@
+/* Full page background */
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  font-family: Arial, sans-serif;
+}
+
+/* Signup box */
+.signup-box {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Title */
+.signup-box h2 {
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.signup-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus effect */
+.signup-box input:focus {
+  border-color: #ff7e5f;
+  box-shadow: 0 0 5px rgba(255,126,95,0.5);
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #ff7e5f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Hover */
+.signup-btn:hover {
+  background-color: #ff5722;
+}
+
+/* Extra text */
+.extra-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.extra-text a {
+  color: #ff5722;
+  text-decoration: none;
+}
+
+.extra-text a:hover {
+  text-decoration: underline;
+}
